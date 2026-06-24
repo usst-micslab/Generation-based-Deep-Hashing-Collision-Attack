@@ -1,0 +1,55 @@
+# Python 3.8 is recommended. The original environment used CUDA 11.3 builds.
+--extra-index-url https://download.pytorch.org/whl/cu113
+-f https://download.openmmlab.com/mmcv/dist/cu113/torch1.11/index.html
+
+torch==1.11.0+cu113
+torchvision==0.12.0+cu113
+torchaudio==0.11.0+cu113
+
+numpy==1.24.3
+Pillow==10.2.0
+tqdm==4.65.0
+matplotlib==3.7.5
+scipy==1.10.1
+scikit-learn==1.3.2
+pandas==2.0.3
+opencv-python==4.9.0.80
+PyYAML==6.0.1
+requests==2.31.0
+
+# Hashing, face, and vision models
+facenet-pytorch==2.5.3
+deepface==0.0.88
+retina-face==0.0.15
+ImageHash==4.3.1
+Photohash==0.4.1
+perception==0.6.8
+timm==0.9.16
+mmcv-full==1.7.2
+
+# HPSv2 / open_clip related dependencies
+huggingface-hub==0.20.3
+transformers==4.27.3
+tokenizers==0.13.3
+sentencepiece==0.1.99
+ftfy==5.8
+regex==2023.12.25
+clint==0.5.1
+datasets==2.10.1
+pyarrow==14.0.2
+webdataset==0.2.86
+braceexpand==0.1.7
+einops==0.7.0
+lpips==0.1.4
+fvcore==0.1.5.post20221221
+
+# Utilities used by bundled model code
+boto3==1.34.53
+gdown==5.1.0
+protobuf==3.20.3
+tensorboard==2.13.0
+typing_extensions==4.5.0
+
+# TensorFlow is mainly needed by DeepFace/RetinaFace on some workflows.
+tensorflow-intel==2.13.0; platform_system == "Windows"
+tensorflow==2.13.0; platform_system != "Windows"

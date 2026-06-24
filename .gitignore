@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Logs and experiment trackers
+*.log
+runs/
+wandb/
+tensorboard/
+
+# Large experiment artifacts. Keep placeholder directories only.
+checkpoints/*
+!checkpoints/**/
+!checkpoints/**/.gitkeep
+
+data/*
+!data/**/
+!data/**/.gitkeep
+
+output/*
+!output/**/
+!output/**/.gitkeep
+
+pretrain_models/*
+!pretrain_models/**/
+!pretrain_models/**/.gitkeep
+
+# Model weights and generated binary artifacts
+*.pth
+*.pt
+*.pyt
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+*.pickle
+
+# Local notes and exported environments
+Environment.txt
+readme.docx
+~$*.docx
